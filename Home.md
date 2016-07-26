@@ -1,3 +1,5 @@
+
+***
 **Features of the newsletter**
 
 * Ability to contribute key highlights 
